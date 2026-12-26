@@ -1,4 +1,4 @@
-<img src="banner.svg" alt="PROPANI, written in ones and zeros" width="100%">
+<img src="banner.svg" alt="PROPANI, written in ones and zeros in a night sky, with a pixel girl at her laptop" width="100%">
 
 <a href="https://github.com/propanisen/Grasscutter"><img src="grasscutter.svg" alt="Grasscutter: a private server for the anime game with the emergency food, made for playing the story" width="100%"></a>
 
